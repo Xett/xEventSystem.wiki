@@ -5,5 +5,8 @@ class Event
 {
 public:
    Event();
+   virtual void Process();
+   bool operator==(const Event& a);
+   int id; 
 };
 ```
