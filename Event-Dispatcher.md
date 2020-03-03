@@ -12,10 +12,10 @@ public:
    EventDispatcher(int owner_id, int event_id);
    void Create(int owner_id);
    void Create(int owner_id, int event_id);
-   Event DispatchEvent();
    bool operator==(const EventDispatcher& a);
    int GetId();
    int GetOwnerId();
    std::list<int>* GetCallbacks();
+   Event DispatchEvent();
 };
 ```
