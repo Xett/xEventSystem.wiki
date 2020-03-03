@@ -8,8 +8,10 @@ class EventDispatcher
    std::list<void> callbacks;
 public:
    EventDispatcher();
-   EventDispatcher(int owner_object_id);
-   EventDispatcher(int owner_object_id, int event_id);
+   EventDispatcher(int owner_id);
+   EventDispatcher(int owner_id, int event_id);
+   void Create(int owner_id);
+   void Create(int owner_id, int event_id);
    Event DispatchEvent();
    bool operator==(const EventDispatcher& a);
    int GetId();
