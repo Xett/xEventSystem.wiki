@@ -1,0 +1,1 @@
+An event dispatcher is an object used by the event system to handle the creation of an event.
