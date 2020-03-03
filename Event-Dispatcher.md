@@ -3,16 +3,15 @@ An event dispatcher is an object used by the event system to handle the creation
 ```c++
 class EventDispatcher
 {
-   int id;
-   std::list<int> children_ids;
+   int event_id;
+   int owner_object_id;
 public:
    EventDispatcher();
-   EventDispatcher(EventSystem* event_system);
-   EventDispatcher(EventSystem* event_system, int id);
+   EventDispatcher(EventSystem* event_system, int owner_object_id);
+   EventDispatcher(EventSystem* event_system, int owner_object_id, int event_id);
    Event DispatchEvent();
    bool operator==(const EventDispatcher& a);
    int GetId();
-   std::list<int>* GetChildrenIds();
-   EventSystem* event_system;
+   int GetOwnerId();
 };
 ```
