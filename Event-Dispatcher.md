@@ -15,7 +15,7 @@ public:
    bool operator==(const EventDispatcher& a);
    int GetId();
    int GetOwnerId();
-   std::list<int>* GetCallbacks();
+   std::list<void>* GetCallbacks();
    Event DispatchEvent();
 };
 ```
