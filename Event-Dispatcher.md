@@ -5,6 +5,7 @@ class EventDispatcher
 {
    int event_id;
    int owner_object_id;
+   std::list<void> callbacks;
 public:
    EventDispatcher();
    EventDispatcher(EventSystem* event_system, int owner_object_id);
