@@ -11,7 +11,7 @@ public:
    void RemoveEvent();
    void Bind();
    void Unbind();
-   void CallEvent();
+   void CallEvent(int event_id);
    void ProcessQueue();
    void ProcessAll();
    void Yield();
